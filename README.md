@@ -2,7 +2,11 @@
 
 A student specimen project: a native Android app written in plain Java that turns any text into a **Code 128** barcode. No Gradle, no third-party libraries. The barcode encoder is written from scratch.
 
-![Barcode Generator screenshot](docs/screenshot.jpg)
+![Barcode Generator poster](docs/poster.png)
+
+## Screenshot
+
+<img src="docs/screenshot.jpg" alt="Barcode Generator screenshot" width="300">
 
 ## Features
 
@@ -36,7 +40,8 @@ src/com/bainamigo/barcodegen/
     BarcodeRenderer.java
     MainActivity.java
 .github/workflows/build.yml   builds the APK on GitHub
-docs/screenshot.jpg
+docs/poster.png               promo poster
+docs/screenshot.jpg           app screenshot
 ```
 
 ## Build
